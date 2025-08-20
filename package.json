@@ -1,0 +1,17 @@
+{
+  "name": "todo-app-express-mongo",
+  "version": "1.0.0",
+  "description": "Simple Todo app with Express + MongoDB and vanilla JS frontend (served statically)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1",
+    "morgan": "^1.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5"
+  }
+}

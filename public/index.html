@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Todo App </title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1>Todo App</h1>
+      <div class="input-row">
+        <input id="todo-input" type="text" placeholder="Yangi vazifa..." />
+        <button id="add-btn" title="Qo'shish">+</button>
+      </div>
+
+      <div class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="active">Active</button>
+        <button data-filter="completed">Completed</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+      <p class="hint">Trashni bossang — ustiga chiziladi va ishlamidi. Qayta bossak — ishlidi. </p>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
